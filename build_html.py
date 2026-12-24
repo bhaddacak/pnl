@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 
-root = Path(__file__).resolve().parent.parent
+root = Path(__file__).resolve().parent
 site_dir = root / "site"
 build_dir = root / "build"
 site_dir.mkdir(exist_ok=True)
